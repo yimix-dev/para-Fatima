@@ -1,9 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta charset="utf-8" />
+    <title>Ramo azul</title>
+    <meta
+      name="claude:search"
+      content="Un ramo de flores azules y una mariposa morpho dibujados con miles de partículas de luz. Las flores se ensamblan y florecen; se puede girar arrastrando y repetir la animación. Incluye una dedicatoria."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body></body>
+  <body>
+    <canvas
+      id="scene"
+      aria-label="Ramo de flores azules con una mariposa. Arrastra para girarlo."
+    ></canvas>
+    <footer>
+      <button id="replay" type="button">Volver a florecer</button>
+      <p>
+        Te regalo estas flores, Fátima. Estas nunca se marchitan JEJEJE Te
+        quiero mucho (Podes deslizar horizontamente para que se mueva el ramo)
+      </p>
+    </footer>
+    <script src="js/bouquet.js"></script>
+    <script src="js/shaders.js"></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>
